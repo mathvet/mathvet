@@ -3,7 +3,7 @@
   "release": "openai-math",
   "upstream_repo": "https://github.com/openai/math",
   "upstream_commit": "4eaee87548250b2682affda7d05d947c05554bae",
-  "generated": "2026-11-25T12:31:11Z",
+  "generated": "2026-12-05T12:31:13Z",
   "review_status": "independent third-party review, pre-referee",
   "families_total": 373,
   "families_with_lean": 245,
@@ -1069,12 +1069,13 @@
   "comparator_running": [],
   "build_in_progress": [],
   "upstream_drift": {
-   "new_commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
-   "new_commit_date": "2026-11-24T16:18:47-08:00",
-   "detected": "2026-11-25T12:30:32Z",
+   "new_commit": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+   "new_commit_date": "2026-12-04T17:03:54-08:00",
+   "detected": "2026-12-05T12:30:32Z",
    "families_new_with_lean": [
     "379",
-    "380"
+    "380",
+    "381"
    ],
    "families_gained_lean": [
     "109"
@@ -1084,7 +1085,8 @@
     "109",
     "130",
     "379",
-    "380"
+    "380",
+    "381"
    ],
    "challenges_new": [
     "ArithmeticHierarchy",
@@ -1093,13 +1095,14 @@
     "MatrixExponent",
     "MultitapeWeakETH",
     "NearSquareRootMultiplication",
+    "SmoothPoincare",
     "Sunflower",
     "VPVNP"
    ],
    "challenges_modified": [
     "ExactFourier"
    ],
-   "report": "upstream-drift/3344da5.md"
+   "report": "upstream-drift/231fff3.md"
   }
  },
  "families": [

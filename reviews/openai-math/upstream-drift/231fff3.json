@@ -1,0 +1,155 @@
+{
+ "reviewed_commit": "4eaee87548250b2682affda7d05d947c05554bae",
+ "new_commit": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+ "new_commit_date": "2026-12-04T17:03:54-08:00",
+ "new_commit_subject": "Merge pull request #7 from openai/codex/update-12-04",
+ "generated": "2026-12-05T12:30:32Z",
+ "files": {
+  "added": 29102,
+  "deleted": 2,
+  "modified": 14,
+  "renamed": 0
+ },
+ "families_total_new": 376,
+ "families_new": [
+  "379",
+  "380",
+  "381"
+ ],
+ "families_new_with_lean": [
+  "379",
+  "380",
+  "381"
+ ],
+ "families_gained_lean": [
+  "109"
+ ],
+ "families_removed": [],
+ "families_catalogue_changed": [],
+ "families_docs_changed": [
+  "107",
+  "109",
+  "130",
+  "379",
+  "380",
+  "381"
+ ],
+ "families_links_changed": [
+  "107",
+  "109"
+ ],
+ "challenges_total_new": 427,
+ "challenges_new": [
+  "ArithmeticHierarchy",
+  "Hirsch",
+  "LinearProgramming",
+  "MatrixExponent",
+  "MultitapeWeakETH",
+  "NearSquareRootMultiplication",
+  "SmoothPoincare",
+  "Sunflower",
+  "VPVNP"
+ ],
+ "challenges_modified": [
+  "ExactFourier"
+ ],
+ "challenges_removed": [
+  "MatrixMultiplication"
+ ],
+ "solution_files_changed": 28753,
+ "challenges_solution_file_changed": [],
+ "preprints_added": 16,
+ "preprints_modified": 0,
+ "build_config_changed": [
+  "lean/lake-manifest.json",
+  "lean/lakefile.lean",
+  "lean/patches/HexBareiss-lean4341.patch",
+  "lean/patches/complexitylib-lean4341.patch",
+  "lean/patches/cslib-lean4341.patch",
+  "lean/patches/lemmata-lean4341.patch"
+ ],
+ "catalogue_files_changed": [
+  "CONTENTS.md",
+  "overview.tex"
+ ],
+ "reaudit": [
+  {
+   "family": "107",
+   "reasons": [
+    "challenge MatrixExponent added",
+    "challenge MatrixMultiplication removed",
+    "scope note changed",
+    "set of linked challenges changed"
+   ],
+   "in_sample": false,
+   "reviewed": true
+  },
+  {
+   "family": "109",
+   "reasons": [
+    "challenge MultitapeWeakETH added",
+    "challenge NearSquareRootMultiplication added",
+    "family gained Lean (first formalization of this family; not among the 235 reviewed)",
+    "new scope note",
+    "set of linked challenges changed"
+   ],
+   "in_sample": false,
+   "reviewed": false
+  },
+  {
+   "family": "130",
+   "reasons": [
+    "challenge ExactFourier modified",
+    "scope note changed"
+   ],
+   "in_sample": false,
+   "reviewed": true
+  },
+  {
+   "family": "379",
+   "reasons": [
+    "challenge ArithmeticHierarchy added",
+    "challenge Sunflower added",
+    "challenge VPVNP added",
+    "new family with Lean (not in the reviewed release)",
+    "new scope note"
+   ],
+   "in_sample": false,
+   "reviewed": false
+  },
+  {
+   "family": "380",
+   "reasons": [
+    "challenge Hirsch added",
+    "challenge LinearProgramming added",
+    "new family with Lean (not in the reviewed release)",
+    "new scope note"
+   ],
+   "in_sample": false,
+   "reviewed": false
+  },
+  {
+   "family": "381",
+   "reasons": [
+    "challenge SmoothPoincare added",
+    "new family with Lean (not in the reviewed release)",
+    "new scope note"
+   ],
+   "in_sample": false,
+   "reviewed": false
+  }
+ ],
+ "rebuild": [
+  "ArithmeticHierarchy",
+  "ExactFourier",
+  "Hirsch",
+  "LinearProgramming",
+  "MatrixExponent",
+  "MultitapeWeakETH",
+  "NearSquareRootMultiplication",
+  "SmoothPoincare",
+  "Sunflower",
+  "VPVNP"
+ ],
+ "sample_affected": []
+}

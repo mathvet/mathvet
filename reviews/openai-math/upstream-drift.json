@@ -1,23 +1,25 @@
 {
  "reviewed_commit": "4eaee87548250b2682affda7d05d947c05554bae",
- "new_commit": "3344da59991ed94f9ba711217b29c1d760badfa6",
- "new_commit_date": "2026-11-24T16:18:47-08:00",
- "new_commit_subject": "Merge pull request #6 from openai/codex/update-11-24",
- "generated": "2026-11-25T12:30:32Z",
+ "new_commit": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+ "new_commit_date": "2026-12-04T17:03:54-08:00",
+ "new_commit_subject": "Merge pull request #7 from openai/codex/update-12-04",
+ "generated": "2026-12-05T12:30:32Z",
  "files": {
-  "added": 26439,
+  "added": 29102,
   "deleted": 2,
   "modified": 14,
   "renamed": 0
  },
- "families_total_new": 375,
+ "families_total_new": 376,
  "families_new": [
   "379",
-  "380"
+  "380",
+  "381"
  ],
  "families_new_with_lean": [
   "379",
-  "380"
+  "380",
+  "381"
  ],
  "families_gained_lean": [
   "109"
@@ -29,13 +31,14 @@
   "109",
   "130",
   "379",
-  "380"
+  "380",
+  "381"
  ],
  "families_links_changed": [
   "107",
   "109"
  ],
- "challenges_total_new": 426,
+ "challenges_total_new": 427,
  "challenges_new": [
   "ArithmeticHierarchy",
   "Hirsch",
@@ -43,6 +46,7 @@
   "MatrixExponent",
   "MultitapeWeakETH",
   "NearSquareRootMultiplication",
+  "SmoothPoincare",
   "Sunflower",
   "VPVNP"
  ],
@@ -52,9 +56,9 @@
  "challenges_removed": [
   "MatrixMultiplication"
  ],
- "solution_files_changed": 26208,
+ "solution_files_changed": 28753,
  "challenges_solution_file_changed": [],
- "preprints_added": 10,
+ "preprints_added": 16,
  "preprints_modified": 0,
  "build_config_changed": [
   "lean/lake-manifest.json",
@@ -123,6 +127,16 @@
    ],
    "in_sample": false,
    "reviewed": false
+  },
+  {
+   "family": "381",
+   "reasons": [
+    "challenge SmoothPoincare added",
+    "new family with Lean (not in the reviewed release)",
+    "new scope note"
+   ],
+   "in_sample": false,
+   "reviewed": false
   }
  ],
  "rebuild": [
@@ -133,6 +147,7 @@
   "MatrixExponent",
   "MultitapeWeakETH",
   "NearSquareRootMultiplication",
+  "SmoothPoincare",
   "Sunflower",
   "VPVNP"
  ],
