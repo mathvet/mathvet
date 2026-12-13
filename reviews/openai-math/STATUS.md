@@ -1,6 +1,6 @@
 # Status — review of openai/math @ `4eaee875`
 
-Generated 2026-12-05T12:31:13Z by `scripts/build_review.py`. Review status: **independent third-party review, pre-referee**.
+Generated 2026-12-13T12:31:15Z by `scripts/build_review.py`. Review status: **independent third-party review, pre-referee**.
 
 | | families |
 |---|---|
@@ -27,4 +27,4 @@ Machine checks obtained at an earlier upstream commit are labelled with that com
 
 ## Upstream drift
 
-Upstream has moved since the reviewed commit: `openai/math` @ `231fff3d` (2026-12-04) adds 9 challenges, gives Lean to 4 families that had none, modifies 1 challenge statements and changes the scope note or catalogue entry of 2 reviewed families. None of this is reviewed yet; every verdict here is about commit `4eaee875`. Changed families are marked in the table; the full list and diffs: [upstream-drift/231fff3.md](https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/upstream-drift/231fff3.md). Checks of the new or changed challenges on the new commit, when run, are in `evidence/upstream-231fff3/`.
+Upstream has moved since the reviewed commit: `openai/math` @ `0a7d702b` (2026-12-12) adds 38 challenges, gives Lean to 7 families that had none, modifies 1 challenge statements and changes the scope note or catalogue entry of 2 reviewed families. None of this is reviewed yet; every verdict here is about commit `4eaee875`. Changed families are marked in the table; the full list and diffs: [upstream-drift/0a7d702.md](https://github.com/mathvet/mathvet/blob/main/reviews/openai-math/upstream-drift/0a7d702.md). Checks of the new or changed challenges on the new commit, when run, are in `evidence/upstream-0a7d702/`.

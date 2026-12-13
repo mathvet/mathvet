@@ -1,25 +1,31 @@
 {
  "reviewed_commit": "4eaee87548250b2682affda7d05d947c05554bae",
- "new_commit": "231fff3d84657fd4e36282e32c099d048bbe6b68",
- "new_commit_date": "2026-12-04T17:03:54-08:00",
- "new_commit_subject": "Merge pull request #7 from openai/codex/update-12-04",
- "generated": "2026-12-05T12:30:32Z",
+ "new_commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+ "new_commit_date": "2026-12-12T09:28:30-08:00",
+ "new_commit_subject": "Merge pull request #8 from openai/codex/update-12-12",
+ "generated": "2026-12-13T12:30:35Z",
  "files": {
-  "added": 29102,
+  "added": 48965,
   "deleted": 2,
-  "modified": 14,
+  "modified": 33,
   "renamed": 0
  },
- "families_total_new": 376,
+ "families_total_new": 379,
  "families_new": [
   "379",
   "380",
-  "381"
+  "381",
+  "382",
+  "383",
+  "384"
  ],
  "families_new_with_lean": [
   "379",
   "380",
-  "381"
+  "381",
+  "382",
+  "383",
+  "384"
  ],
  "families_gained_lean": [
   "109"
@@ -32,23 +38,55 @@
   "130",
   "379",
   "380",
-  "381"
+  "381",
+  "382",
+  "383",
+  "384"
  ],
  "families_links_changed": [
   "107",
   "109"
  ],
- "challenges_total_new": 427,
+ "challenges_total_new": 456,
  "challenges_new": [
+  "AlgebraicIndependenceEPi",
+  "AlgebraicIndependenceExpPi",
   "ArithmeticHierarchy",
+  "ClassicalABC",
+  "ComplexFourExponentials",
+  "ComplexLogarithms",
+  "CurvePeriodApproximation",
+  "CurvePeriodSubspace",
+  "EffectiveABC",
+  "EffectiveVojta",
+  "EffectiveZilberPink",
+  "ExponentialPowers",
+  "ExtendedRiemannHypothesis",
+  "FourExponentials",
+  "HeckeArtin",
   "Hirsch",
+  "HoffmanBasis",
   "LinearProgramming",
   "MatrixExponent",
+  "MinimalFourTermException",
   "MultitapeWeakETH",
   "NearSquareRootMultiplication",
+  "PadicLogarithms",
+  "PadicSchanuel",
+  "PiPolynomialApproximation",
+  "RiemannZetaValues",
+  "Schanuel",
+  "SchanuelDiscrepancies",
+  "SharpHigherABC",
   "SmoothPoincare",
+  "SmoothPoincareClearing",
   "Sunflower",
-  "VPVNP"
+  "TranscendentalExpExp",
+  "TruncatedVojta",
+  "UnboundedVojta",
+  "VPVNP",
+  "YamabeFamily",
+  "ZagierMZV"
  ],
  "challenges_modified": [
   "ExactFourier"
@@ -56,10 +94,10 @@
  "challenges_removed": [
   "MatrixMultiplication"
  ],
- "solution_files_changed": 28753,
+ "solution_files_changed": 48511,
  "challenges_solution_file_changed": [],
- "preprints_added": 16,
- "preprints_modified": 0,
+ "preprints_added": 28,
+ "preprints_modified": 18,
  "build_config_changed": [
   "lean/lake-manifest.json",
   "lean/lakefile.lean",
@@ -137,19 +175,102 @@
    ],
    "in_sample": false,
    "reviewed": false
+  },
+  {
+   "family": "382",
+   "reasons": [
+    "challenge AlgebraicIndependenceEPi added",
+    "challenge AlgebraicIndependenceExpPi added",
+    "challenge ComplexFourExponentials added",
+    "challenge ComplexLogarithms added",
+    "challenge CurvePeriodApproximation added",
+    "challenge CurvePeriodSubspace added",
+    "challenge ExponentialPowers added",
+    "challenge FourExponentials added",
+    "challenge HoffmanBasis added",
+    "challenge PadicLogarithms added",
+    "challenge PadicSchanuel added",
+    "challenge PiPolynomialApproximation added",
+    "challenge RiemannZetaValues added",
+    "challenge Schanuel added",
+    "challenge SchanuelDiscrepancies added",
+    "challenge TranscendentalExpExp added",
+    "challenge ZagierMZV added",
+    "new family with Lean (not in the reviewed release)",
+    "new scope note"
+   ],
+   "in_sample": false,
+   "reviewed": false
+  },
+  {
+   "family": "383",
+   "reasons": [
+    "challenge ClassicalABC added",
+    "challenge EffectiveABC added",
+    "challenge EffectiveVojta added",
+    "challenge EffectiveZilberPink added",
+    "challenge MinimalFourTermException added",
+    "challenge SharpHigherABC added",
+    "challenge TruncatedVojta added",
+    "challenge UnboundedVojta added",
+    "new family with Lean (not in the reviewed release)",
+    "new scope note"
+   ],
+   "in_sample": false,
+   "reviewed": false
+  },
+  {
+   "family": "384",
+   "reasons": [
+    "challenge ExtendedRiemannHypothesis added",
+    "challenge HeckeArtin added",
+    "new family with Lean (not in the reviewed release)",
+    "new scope note"
+   ],
+   "in_sample": false,
+   "reviewed": false
   }
  ],
  "rebuild": [
+  "AlgebraicIndependenceEPi",
+  "AlgebraicIndependenceExpPi",
   "ArithmeticHierarchy",
+  "ClassicalABC",
+  "ComplexFourExponentials",
+  "ComplexLogarithms",
+  "CurvePeriodApproximation",
+  "CurvePeriodSubspace",
+  "EffectiveABC",
+  "EffectiveVojta",
+  "EffectiveZilberPink",
   "ExactFourier",
+  "ExponentialPowers",
+  "ExtendedRiemannHypothesis",
+  "FourExponentials",
+  "HeckeArtin",
   "Hirsch",
+  "HoffmanBasis",
   "LinearProgramming",
   "MatrixExponent",
+  "MinimalFourTermException",
   "MultitapeWeakETH",
   "NearSquareRootMultiplication",
+  "PadicLogarithms",
+  "PadicSchanuel",
+  "PiPolynomialApproximation",
+  "RiemannZetaValues",
+  "Schanuel",
+  "SchanuelDiscrepancies",
+  "SharpHigherABC",
   "SmoothPoincare",
+  "SmoothPoincareClearing",
   "Sunflower",
-  "VPVNP"
+  "TranscendentalExpExp",
+  "TruncatedVojta",
+  "UnboundedVojta",
+  "VPVNP",
+  "YamabeFamily",
+  "ZagierMZV"
  ],
  "sample_affected": []
 }

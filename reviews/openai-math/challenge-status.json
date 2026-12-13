@@ -3,7 +3,7 @@
   "release": "openai-math",
   "upstream_repo": "https://github.com/openai/math",
   "upstream_commit": "4eaee87548250b2682affda7d05d947c05554bae",
-  "generated": "2026-12-05T12:31:13Z",
+  "generated": "2026-12-13T12:31:15Z",
   "review_status": "independent third-party review, pre-referee",
   "families_total": 373,
   "families_with_lean": 245,
@@ -1069,13 +1069,16 @@
   "comparator_running": [],
   "build_in_progress": [],
   "upstream_drift": {
-   "new_commit": "231fff3d84657fd4e36282e32c099d048bbe6b68",
-   "new_commit_date": "2026-12-04T17:03:54-08:00",
-   "detected": "2026-12-05T12:30:32Z",
+   "new_commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+   "new_commit_date": "2026-12-12T09:28:30-08:00",
+   "detected": "2026-12-13T12:30:35Z",
    "families_new_with_lean": [
     "379",
     "380",
-    "381"
+    "381",
+    "382",
+    "383",
+    "384"
    ],
    "families_gained_lean": [
     "109"
@@ -1086,23 +1089,55 @@
     "130",
     "379",
     "380",
-    "381"
+    "381",
+    "382",
+    "383",
+    "384"
    ],
    "challenges_new": [
+    "AlgebraicIndependenceEPi",
+    "AlgebraicIndependenceExpPi",
     "ArithmeticHierarchy",
+    "ClassicalABC",
+    "ComplexFourExponentials",
+    "ComplexLogarithms",
+    "CurvePeriodApproximation",
+    "CurvePeriodSubspace",
+    "EffectiveABC",
+    "EffectiveVojta",
+    "EffectiveZilberPink",
+    "ExponentialPowers",
+    "ExtendedRiemannHypothesis",
+    "FourExponentials",
+    "HeckeArtin",
     "Hirsch",
+    "HoffmanBasis",
     "LinearProgramming",
     "MatrixExponent",
+    "MinimalFourTermException",
     "MultitapeWeakETH",
     "NearSquareRootMultiplication",
+    "PadicLogarithms",
+    "PadicSchanuel",
+    "PiPolynomialApproximation",
+    "RiemannZetaValues",
+    "Schanuel",
+    "SchanuelDiscrepancies",
+    "SharpHigherABC",
     "SmoothPoincare",
+    "SmoothPoincareClearing",
     "Sunflower",
-    "VPVNP"
+    "TranscendentalExpExp",
+    "TruncatedVojta",
+    "UnboundedVojta",
+    "VPVNP",
+    "YamabeFamily",
+    "ZagierMZV"
    ],
    "challenges_modified": [
     "ExactFourier"
    ],
-   "report": "upstream-drift/231fff3.md"
+   "report": "upstream-drift/0a7d702.md"
   }
  },
  "challenges": [
