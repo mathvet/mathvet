@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
-# MathVet review of https://github.com/openai/math at commit 4eaee87548250b2682affda7d05d947c05554bae, generated 2026-12-13T12:31:15Z by scripts/build_review.py.
+# MathVet review of https://github.com/openai/math at commit 4eaee87548250b2682affda7d05d947c05554bae, generated 2026-12-15T12:31:18Z by scripts/build_review.py.
 # This file uses the formalization.yaml v0.4 standard as a review layer: `repository` points at the reviewed formalization,
 # `alignment.statements` lists every Comparator challenge (status `proved`, per the lab's configuration) and, for every
 # family whose Lean does not state the headline in full, the headline itself (status `not-formalized` or
@@ -3132,7 +3132,7 @@ review:
   - Tejpal Virk (independent reviewer, Berkeley, CA; MathVet, github.com/mathvet); no author of the reviewed formalization
     took part
   notes: 'Statement fidelity only: whether each Comparator challenge statement states its family''s headline claim.
-    Proof correctness is left to Lean/Comparator; the truth of unformalized claims is not assessed. Published 2026-12-13.
+    Proof correctness is left to Lean/Comparator; the truth of unformalized claims is not assessed. Published 2026-12-15.
     Error-rate protocol: 40 families (12 documented divergences with certainty, 14 drawn from the other non-full
     families, 14 drawn from the full families; seeded draw, sample.txt and its SHA-256 committed before any re-reading),
     two named referees who read Lean classify independently under the same rubric, a third adjudicates; the stratum-weighted
@@ -8170,7 +8170,7 @@ mathvet:
     release: openai-math
     upstream_repo: https://github.com/openai/math
     upstream_commit: 4eaee87548250b2682affda7d05d947c05554bae
-    generated: '2026-12-13T12:31:15Z'
+    generated: '2026-12-15T12:31:18Z'
     review_status: independent third-party review, pre-referee
     families_total: 373
     families_with_lean: 245
@@ -9231,9 +9231,9 @@ mathvet:
     comparator_running: []
     build_in_progress: []
     upstream_drift:
-      new_commit: 0a7d702ba75db81ba09de7600adeefcd637588c1
-      new_commit_date: '2026-12-12T09:28:30-08:00'
-      detected: '2026-12-13T12:30:35Z'
+      new_commit: d8a83e95f2784780115951f4e26343f0de305676
+      new_commit_date: '2026-12-14T23:46:08-08:00'
+      detected: '2026-12-15T12:30:36Z'
       families_new_with_lean:
       - '379'
       - '380'
@@ -9241,6 +9241,7 @@ mathvet:
       - '382'
       - '383'
       - '384'
+      - '385'
       families_gained_lean:
       - '109'
       families_to_reread:
@@ -9253,10 +9254,12 @@ mathvet:
       - '382'
       - '383'
       - '384'
+      - '385'
       challenges_new:
       - AlgebraicIndependenceEPi
       - AlgebraicIndependenceExpPi
       - ArithmeticHierarchy
+      - Beal
       - ClassicalABC
       - ComplexFourExponentials
       - ComplexLogarithms
@@ -9267,6 +9270,7 @@ mathvet:
       - EffectiveZilberPink
       - ExponentialPowers
       - ExtendedRiemannHypothesis
+      - FermatLastTheorem
       - FourExponentials
       - HeckeArtin
       - Hirsch
@@ -9294,11 +9298,11 @@ mathvet:
       - ZagierMZV
       challenges_modified:
       - ExactFourier
-      report: upstream-drift/0a7d702.md
-  upstream_drift: 'Upstream has moved since the reviewed commit: openai/math @ 0a7d702b (2026-12-12) adds 38 challenges,
-    gives Lean to 7 families that had none, modifies 1 challenge statements and changes the scope note or catalogue
+      report: upstream-drift/d8a83e9.md
+  upstream_drift: 'Upstream has moved since the reviewed commit: openai/math @ d8a83e95 (2026-12-14) adds 40 challenges,
+    gives Lean to 8 families that had none, modifies 1 challenge statements and changes the scope note or catalogue
     entry of 2 reviewed families. None of this is reviewed yet; every verdict here is about commit 4eaee875. Changed
-    families are marked in the table; the full list and diffs: upstream-drift/0a7d702.md.'
+    families are marked in the table; the full list and diffs: upstream-drift/d8a83e9.md.'
   verdict_scale:
     full: the Comparator statement(s) state the family headline faithfully
     partial: only a special case, or only one of several co-equal headline claims

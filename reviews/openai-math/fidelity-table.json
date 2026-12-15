@@ -3,7 +3,7 @@
   "release": "openai-math",
   "upstream_repo": "https://github.com/openai/math",
   "upstream_commit": "4eaee87548250b2682affda7d05d947c05554bae",
-  "generated": "2026-12-13T12:31:15Z",
+  "generated": "2026-12-15T12:31:18Z",
   "review_status": "independent third-party review, pre-referee",
   "families_total": 373,
   "families_with_lean": 245,
@@ -1069,16 +1069,17 @@
   "comparator_running": [],
   "build_in_progress": [],
   "upstream_drift": {
-   "new_commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
-   "new_commit_date": "2026-12-12T09:28:30-08:00",
-   "detected": "2026-12-13T12:30:35Z",
+   "new_commit": "d8a83e95f2784780115951f4e26343f0de305676",
+   "new_commit_date": "2026-12-14T23:46:08-08:00",
+   "detected": "2026-12-15T12:30:36Z",
    "families_new_with_lean": [
     "379",
     "380",
     "381",
     "382",
     "383",
-    "384"
+    "384",
+    "385"
    ],
    "families_gained_lean": [
     "109"
@@ -1092,12 +1093,14 @@
     "381",
     "382",
     "383",
-    "384"
+    "384",
+    "385"
    ],
    "challenges_new": [
     "AlgebraicIndependenceEPi",
     "AlgebraicIndependenceExpPi",
     "ArithmeticHierarchy",
+    "Beal",
     "ClassicalABC",
     "ComplexFourExponentials",
     "ComplexLogarithms",
@@ -1108,6 +1111,7 @@
     "EffectiveZilberPink",
     "ExponentialPowers",
     "ExtendedRiemannHypothesis",
+    "FermatLastTheorem",
     "FourExponentials",
     "HeckeArtin",
     "Hirsch",
@@ -1137,7 +1141,7 @@
    "challenges_modified": [
     "ExactFourier"
    ],
-   "report": "upstream-drift/0a7d702.md"
+   "report": "upstream-drift/d8a83e9.md"
   }
  },
  "families": [
