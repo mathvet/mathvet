@@ -3,7 +3,7 @@
   "release": "openai-math",
   "upstream_repo": "https://github.com/openai/math",
   "upstream_commit": "4eaee87548250b2682affda7d05d947c05554bae",
-  "generated": "2026-12-15T12:31:18Z",
+  "generated": "2026-12-20T12:31:23Z",
   "review_status": "independent third-party review, pre-referee",
   "families_total": 373,
   "families_with_lean": 245,
@@ -1069,9 +1069,9 @@
   "comparator_running": [],
   "build_in_progress": [],
   "upstream_drift": {
-   "new_commit": "d8a83e95f2784780115951f4e26343f0de305676",
-   "new_commit_date": "2026-12-14T23:46:08-08:00",
-   "detected": "2026-12-15T12:30:36Z",
+   "new_commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+   "new_commit_date": "2026-12-19T17:19:35-08:00",
+   "detected": "2026-12-20T12:30:41Z",
    "families_new_with_lean": [
     "379",
     "380",
@@ -1079,7 +1079,8 @@
     "382",
     "383",
     "384",
-    "385"
+    "385",
+    "386"
    ],
    "families_gained_lean": [
     "109"
@@ -1094,12 +1095,14 @@
     "382",
     "383",
     "384",
-    "385"
+    "385",
+    "386"
    ],
    "challenges_new": [
     "AlgebraicIndependenceEPi",
     "AlgebraicIndependenceExpPi",
     "ArithmeticHierarchy",
+    "BSD",
     "Beal",
     "ClassicalABC",
     "ComplexFourExponentials",
@@ -1113,6 +1116,7 @@
     "ExtendedRiemannHypothesis",
     "FermatLastTheorem",
     "FourExponentials",
+    "FunctionFieldBSD",
     "HeckeArtin",
     "Hirsch",
     "HoffmanBasis",
@@ -1127,10 +1131,13 @@
     "RiemannZetaValues",
     "Schanuel",
     "SchanuelDiscrepancies",
+    "ShaAV",
+    "ShaFiniteness",
     "SharpHigherABC",
     "SmoothPoincare",
     "SmoothPoincareClearing",
     "Sunflower",
+    "TateDivisorsSurface",
     "TranscendentalExpExp",
     "TruncatedVojta",
     "UnboundedVojta",
@@ -1141,7 +1148,7 @@
    "challenges_modified": [
     "ExactFourier"
    ],
-   "report": "upstream-drift/d8a83e9.md"
+   "report": "upstream-drift/25d68c0.md"
   }
  },
  "families": [

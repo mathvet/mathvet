@@ -1,16 +1,16 @@
 {
  "reviewed_commit": "4eaee87548250b2682affda7d05d947c05554bae",
- "new_commit": "d8a83e95f2784780115951f4e26343f0de305676",
- "new_commit_date": "2026-12-14T23:46:08-08:00",
- "new_commit_subject": "Merge pull request #9 from openai/codex/update-12-14",
- "generated": "2026-12-15T12:30:36Z",
+ "new_commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+ "new_commit_date": "2026-12-19T17:19:35-08:00",
+ "new_commit_subject": "Merge pull request #10 from openai/codex/update-12-19",
+ "generated": "2026-12-20T12:30:41Z",
  "files": {
-  "added": 51887,
+  "added": 75511,
   "deleted": 2,
-  "modified": 33,
+  "modified": 37,
   "renamed": 0
  },
- "families_total_new": 380,
+ "families_total_new": 381,
  "families_new": [
   "379",
   "380",
@@ -18,7 +18,8 @@
   "382",
   "383",
   "384",
-  "385"
+  "385",
+  "386"
  ],
  "families_new_with_lean": [
   "379",
@@ -27,7 +28,8 @@
   "382",
   "383",
   "384",
-  "385"
+  "385",
+  "386"
  ],
  "families_gained_lean": [
   "109"
@@ -44,17 +46,19 @@
   "382",
   "383",
   "384",
-  "385"
+  "385",
+  "386"
  ],
  "families_links_changed": [
   "107",
   "109"
  ],
- "challenges_total_new": 458,
+ "challenges_total_new": 463,
  "challenges_new": [
   "AlgebraicIndependenceEPi",
   "AlgebraicIndependenceExpPi",
   "ArithmeticHierarchy",
+  "BSD",
   "Beal",
   "ClassicalABC",
   "ComplexFourExponentials",
@@ -68,6 +72,7 @@
   "ExtendedRiemannHypothesis",
   "FermatLastTheorem",
   "FourExponentials",
+  "FunctionFieldBSD",
   "HeckeArtin",
   "Hirsch",
   "HoffmanBasis",
@@ -82,10 +87,13 @@
   "RiemannZetaValues",
   "Schanuel",
   "SchanuelDiscrepancies",
+  "ShaAV",
+  "ShaFiniteness",
   "SharpHigherABC",
   "SmoothPoincare",
   "SmoothPoincareClearing",
   "Sunflower",
+  "TateDivisorsSurface",
   "TranscendentalExpExp",
   "TruncatedVojta",
   "UnboundedVojta",
@@ -99,13 +107,14 @@
  "challenges_removed": [
   "MatrixMultiplication"
  ],
- "solution_files_changed": 49170,
+ "solution_files_changed": 72768,
  "challenges_solution_file_changed": [],
- "preprints_added": 32,
+ "preprints_added": 36,
  "preprints_modified": 18,
  "build_config_changed": [
   "lean/lake-manifest.json",
   "lean/lakefile.lean",
+  "lean/patches/ClassFieldTheory-lean4341.patch",
   "lean/patches/HexBareiss-lean4341.patch",
   "lean/patches/complexitylib-lean4341.patch",
   "lean/patches/cslib-lean4341.patch",
@@ -245,12 +254,27 @@
    ],
    "in_sample": false,
    "reviewed": false
+  },
+  {
+   "family": "386",
+   "reasons": [
+    "challenge BSD added",
+    "challenge FunctionFieldBSD added",
+    "challenge ShaAV added",
+    "challenge ShaFiniteness added",
+    "challenge TateDivisorsSurface added",
+    "new family with Lean (not in the reviewed release)",
+    "new scope note"
+   ],
+   "in_sample": false,
+   "reviewed": false
   }
  ],
  "rebuild": [
   "AlgebraicIndependenceEPi",
   "AlgebraicIndependenceExpPi",
   "ArithmeticHierarchy",
+  "BSD",
   "Beal",
   "ClassicalABC",
   "ComplexFourExponentials",
@@ -265,6 +289,7 @@
   "ExtendedRiemannHypothesis",
   "FermatLastTheorem",
   "FourExponentials",
+  "FunctionFieldBSD",
   "HeckeArtin",
   "Hirsch",
   "HoffmanBasis",
@@ -279,10 +304,13 @@
   "RiemannZetaValues",
   "Schanuel",
   "SchanuelDiscrepancies",
+  "ShaAV",
+  "ShaFiniteness",
   "SharpHigherABC",
   "SmoothPoincare",
   "SmoothPoincareClearing",
   "Sunflower",
+  "TateDivisorsSurface",
   "TranscendentalExpExp",
   "TruncatedVojta",
   "UnboundedVojta",
