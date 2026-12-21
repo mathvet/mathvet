@@ -33,7 +33,7 @@ Read the [explainer](EXPLAINER.md) first. Nothing here claims that any theorem i
 ## Reproduce
 
 ```sh
-git clone https://github.com/openai/math upstream/openai-math && git -C upstream/openai-math checkout fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb
+git clone https://github.com/openai/math upstream/openai-math && git -C upstream/openai-math checkout 4eaee87548250b2682affda7d05d947c05554bae
 pip install pyyaml markdown
 python3 scripts/build_review.py            # tables, YAML, site from the committed sources and logs
 checker/run_queue.sh CirculantHadamard     # rebuild and re-check a challenge yourself (see checker/README.md)
